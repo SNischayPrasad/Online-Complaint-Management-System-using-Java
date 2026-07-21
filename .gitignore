@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# Local Maven installation used only on this computer
+.tools/
+
+# Local server logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+*.iml
